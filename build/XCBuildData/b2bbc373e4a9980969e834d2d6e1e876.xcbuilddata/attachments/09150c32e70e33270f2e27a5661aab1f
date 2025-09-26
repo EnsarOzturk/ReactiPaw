@@ -1,0 +1,4 @@
+module GoogleUtilities_Environment {
+umbrella "/Users/ensar/Library/Developer/Xcode/DerivedData/ReactiPaw-atvfzckthifagxfisxbsykkiucww/SourcePackages/checkouts/GoogleUtilities/GoogleUtilities/Environment/Public"
+export *
+}

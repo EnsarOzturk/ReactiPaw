@@ -1,0 +1,4 @@
+module GTMSessionFetcherCore {
+umbrella "/Users/ensar/Library/Developer/Xcode/DerivedData/ReactiPaw-atvfzckthifagxfisxbsykkiucww/SourcePackages/checkouts/gtm-session-fetcher/Sources/Core/Public"
+export *
+}

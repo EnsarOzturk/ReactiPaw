@@ -1,0 +1,4 @@
+module GoogleDataTransport {
+umbrella header "/Users/ensar/Library/Developer/Xcode/DerivedData/ReactiPaw-atvfzckthifagxfisxbsykkiucww/SourcePackages/checkouts/GoogleDataTransport/GoogleDataTransport/GDTCORLibrary/Public/GoogleDataTransport/GoogleDataTransport.h"
+export *
+}

@@ -1,0 +1,4 @@
+module FirebaseSessionsObjC {
+umbrella "/Users/ensar/Library/Developer/Xcode/DerivedData/ReactiPaw-atvfzckthifagxfisxbsykkiucww/SourcePackages/checkouts/firebase-ios-sdk/FirebaseSessions/SourcesObjC"
+export *
+}

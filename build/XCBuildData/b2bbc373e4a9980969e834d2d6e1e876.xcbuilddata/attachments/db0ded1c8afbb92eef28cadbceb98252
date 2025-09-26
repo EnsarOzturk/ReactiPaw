@@ -1,0 +1,4 @@
+module GoogleUtilities_AppDelegateSwizzler {
+umbrella "/Users/ensar/Library/Developer/Xcode/DerivedData/ReactiPaw-atvfzckthifagxfisxbsykkiucww/SourcePackages/checkouts/GoogleUtilities/GoogleUtilities/AppDelegateSwizzler/Public"
+export *
+}

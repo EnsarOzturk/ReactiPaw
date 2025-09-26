@@ -1,0 +1,4 @@
+module leveldb {
+umbrella "/Users/ensar/Library/Developer/Xcode/DerivedData/ReactiPaw-atvfzckthifagxfisxbsykkiucww/SourcePackages/checkouts/leveldb/include"
+export *
+}

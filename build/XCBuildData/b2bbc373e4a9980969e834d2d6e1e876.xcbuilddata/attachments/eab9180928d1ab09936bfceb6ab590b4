@@ -1,0 +1,198 @@
+{
+  "" : {
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ReactiPaw-master.dia",
+    "emit-module-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ReactiPaw-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ReactiPaw-master-emit-module.dia",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ReactiPaw-master.swiftdeps"
+  },
+  "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/ContentView.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ContentView.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ContentView.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ContentView.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ContentView.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ContentView.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ContentView~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Core/Authentication/AuthenticationManager.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationManager.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationManager.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationManager.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationManager.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationManager.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationManager.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationManager.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationManager~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Core/Networking/FirebaseManager.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/FirebaseManager.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/FirebaseManager.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/FirebaseManager.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/FirebaseManager.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/FirebaseManager.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/FirebaseManager.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/FirebaseManager.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/FirebaseManager~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Core/Profile/DogProfileManager.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileManager.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileManager.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileManager.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileManager.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileManager.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileManager.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileManager.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileManager~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Core/Profile/UserProfileManager.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileManager.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileManager.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileManager.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileManager.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileManager.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileManager.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileManager.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileManager~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Extensions/View+Extensions.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/View+Extensions.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/View+Extensions.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/View+Extensions.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/View+Extensions.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/View+Extensions.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/View+Extensions.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/View+Extensions.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/View+Extensions~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Models/DogProfile.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfile.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfile.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfile.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfile.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfile.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfile.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfile.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfile~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Models/User.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/User.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/User.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/User.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/User.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/User.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/User.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/User.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/User~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/ReactiPawApp.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ReactiPawApp.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ReactiPawApp.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ReactiPawApp.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ReactiPawApp.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ReactiPawApp.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ReactiPawApp.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ReactiPawApp.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/ReactiPawApp~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Utils/Constants.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/Constants.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/Constants.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/Constants.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/Constants.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/Constants.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/Constants.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/Constants.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/Constants~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Views/Authentication/AuthenticationView.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationView.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationView.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationView.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationView.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationView.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationView.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationView.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/AuthenticationView~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Views/Authentication/SignInView.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignInView.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignInView.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignInView.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignInView.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignInView.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignInView.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignInView.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignInView~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Views/Authentication/SignUpView.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignUpView.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignUpView.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignUpView.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignUpView.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignUpView.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignUpView.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignUpView.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/SignUpView~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Views/Main/MainTabView.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/MainTabView.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/MainTabView.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/MainTabView.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/MainTabView.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/MainTabView.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/MainTabView.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/MainTabView.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/MainTabView~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Views/Onboarding/OnboardingView.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/OnboardingView.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/OnboardingView.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/OnboardingView.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/OnboardingView.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/OnboardingView.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/OnboardingView.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/OnboardingView.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/OnboardingView~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Views/Profile/DogProfileSetupView.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileSetupView.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileSetupView.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileSetupView.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileSetupView.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileSetupView.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileSetupView.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileSetupView.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/DogProfileSetupView~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Views/Profile/UserProfileSetupView.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileSetupView.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileSetupView.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileSetupView.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileSetupView.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileSetupView.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileSetupView.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileSetupView.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/UserProfileSetupView~partial.swiftmodule"
+  },
+  "/Users/ensar/Developer/ReactiPaw/ReactiPaw/Views/RootView.swift" : {
+    "const-values" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/RootView.swiftconstvalues",
+    "dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/RootView.d",
+    "diagnostics" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/RootView.dia",
+    "index-unit-output-path" : "/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/RootView.o",
+    "llvm-bc" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/RootView.bc",
+    "object" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/RootView.o",
+    "swift-dependencies" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/RootView.swiftdeps",
+    "swiftmodule" : "/Users/ensar/Developer/ReactiPaw/build/ReactiPaw.build/Debug-iphonesimulator/ReactiPaw.build/Objects-normal/x86_64/RootView~partial.swiftmodule"
+  }
+}

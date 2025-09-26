@@ -1,0 +1,4 @@
+module FirebaseInAppMessagingTarget {
+umbrella "/Users/ensar/Library/Developer/Xcode/DerivedData/ReactiPaw-atvfzckthifagxfisxbsykkiucww/SourcePackages/checkouts/firebase-ios-sdk/SwiftPM-PlatformExclude/FirebaseInAppMessagingWrap/include"
+export *
+}

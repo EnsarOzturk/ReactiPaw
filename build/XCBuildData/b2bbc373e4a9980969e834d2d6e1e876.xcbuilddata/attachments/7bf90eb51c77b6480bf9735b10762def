@@ -1,0 +1,4 @@
+module FirebaseCoreExtension {
+umbrella "/Users/ensar/Library/Developer/Xcode/DerivedData/ReactiPaw-atvfzckthifagxfisxbsykkiucww/SourcePackages/checkouts/firebase-ios-sdk/FirebaseCore/Extension"
+export *
+}
